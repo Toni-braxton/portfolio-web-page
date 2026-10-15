@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Professional Portfolio</title>
+    <style>
+        /* Simple styling for readability and layout structure */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            color: #333;
+        }
+        header {
+            background: #2c3e50;
+            color: #fff;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            margin: 0;
+            padding: 0;
+        }
+        nav ul li {
+            margin: 0 15px;
+        }
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav ul li a:hover {
+            color: #3498db;
+        }
+        section {
+            padding: 40px 20px;
+            max-width: 900px;
+            margin: auto;
+            border-bottom: 1px solid #eee;
+        }
+        h2 {
+            color: #2c3e50;
+        }
+        .project-card, .resume-block {
+            background: #f9f9f9;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-left: 4px solid #3498db;
+        }
+        form {
+            display: flex;
+            flex-direction: column;
+        }
+        form label {
+            margin-top: 10px;
+            font-weight: bold;
+        }
+        form input, form textarea {
+            padding: 8px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        form button {
+            margin-top: 15px;
+            padding: 10px;
+            background: #3498db;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+        form button:hover {
+            background: #2980b9;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #2c3e50;
+            color: white;
+        }
+        video {
+            width: 100%;
+            max-width: 600px;
+            height: auto;
+            display: block;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#work">Work</a></li>
+                <li><a href="#resume">Resume</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Home / Hero Section -->
+    <section id="home">
+        <h1>Welcome to My Portfolio</h1>
+        <p>Hi, I am an aspiring developer building clean, functional, and user-centric web applications.</p>
+        
+        <!-- Embedded Video Requirement -->
+        <h3>Featured Video Introduction</h3>
+        <video controls>
+            <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About Me</h2>
+        <p>I am passionate about software engineering, problem-solving, and creating intuitive digital products. When I'm not coding, I enjoy exploring new technologies and building creative side projects.</p>
+        
+        <h3>Core Skills (Lists Requirement)</h3>
+        <ul>
+            <li>HTML5 & Semantic Markup</li>
+            <li>CSS3 & Responsive Layouts</li>
+            <li>JavaScript Fundamentals</li>
+            <li>Git & GitHub Version Control</li>
+        </ul>
+    </section>
+
+    <!-- Work Section -->
+    <section id="work">
+        <h2>My Work</h2>
+        <p>Here are some of the projects I have worked on:</p>
+        
+        <div class="project-card">
+            <h3>AI Product Idea Brief Generator</h3>
+            <p>A tool and structured outline framework designed to help developers conceptualize AI-powered products before coding.</p>
+        </div>
+        
+        <div class="project-card">
+            <h3>Responsive Landing Page</h3>
+            <p>A modern, mobile-friendly marketing page built using semantic HTML and CSS Grid/Flexbox.</p>
+        </div>
+    </section>
+
+    <!-- Resume Section (Using a Table Requirement) -->
+    <section id="resume">
+        <h2>Resume</h2>
+        <p>A brief summary of my education and experience:</p>
+        
+        <table border="1" cellpadding="10" cellspacing="0" style="width:100%; border-collapse: collapse; margin-top: 15px;">
+            <thead>
+                <tr style="background: #f2f2f2;">
+                    <th>Year</th>
+                    <th>Role / Qualification</th>
+                    <th>Institution / Organization</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>2026 - Present</td>
+                    <td>Software Engineering Student</td>
+                    <td>GoMyCode</td>
+                </tr>
+                <tr>
+                    <td>2025</td>
+                    <td>Independent Web Developer</td>
+                    <td>Freelance</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- Contact Section (Using HTML Forms Requirement) -->
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <p>Have a question or want to collaborate? Send me a message below:</p>
+        
+        <form action="#" method="POST">
+            <label for="name">Your Name:</label>
+            <input type="text" id="name" name="name" required placeholder="Enter your name">
+
+            <label for="email">Your Email:</label>
+            <input type="email" id="email" name="email" required placeholder="Enter your email">
+
+            <label for="message">Your Message:</label>
+            <textarea id="message" name="message" rows="5" required placeholder="Type your message here..."></textarea>
+
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 My Portfolio. Built with semantic HTML & CSS.</p>
+    </footer>
+
+</body>
+</html>
